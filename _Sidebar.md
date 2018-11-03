@@ -1,4 +1,4 @@
-- Home
-- 编码规范
-- Git使用指南
-- Vim Cheat sheet
+- [Home](https://github.com/InfoRuc/MiniDB/wiki)
+- [编码规范](https://github.com/InfoRuc/MiniDB/wiki/%E7%BC%96%E7%A0%81%E8%A7%84%E8%8C%83)
+- [Git使用指南](https://github.com/InfoRuc/MiniDB/wiki/Git%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+- [Vim Cheat sheet](https://github.com/InfoRuc/MiniDB/wiki/Vim-cheat-sheet)
