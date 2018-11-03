@@ -1,13 +1,8 @@
 # A Great Vim Cheat Sheet
 
-
-Note: If you’re decent at Vim and want your mind blown, check out [Advanced Vim](advanced.html).
-
-I’ve compiled a list of *essential* Vim commands that I use every day. I then give a few instructions on how to making Vim as great as it should be, because it’s painful without configuration.
-
 ## Cursor movement (Inside command/normal mode)
 
-<img src="images/hjkl.png" alt="The four directions in Vim, keys h, j, k, and l."/>
+![vim-direct](https://github.com/theicfire/vimsheet/blob/gh-pages/images/hjkl.png)
 
 * `w` - jump by start of words (punctuation considered words)
 * `W` - jump by words (spaces separate words)
